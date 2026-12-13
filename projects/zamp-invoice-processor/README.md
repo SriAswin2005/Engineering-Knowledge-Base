@@ -25,6 +25,8 @@ Install requirements.txt and use `python tests/run_all_samples.py` with the docu
 The README and corpus reports distinguish offline rule tests from live-model development runs. All 33 scored offline cases were held or rejected, so zero unsafe approvals there says little about approval quality. The Gemini development evaluation recorded two dangerous approvals among 20 documents. The README associates both with ambiguous dates and describes a subsequent manual date-choice step. A post-change error rate is unknown.
 
 
+The development report scores 12 of 20 invoice dates and 14 of 20 totals as correct. Keep these field-level denominators separate from final decision accuracy. [Artifact](https://github.com/SriAswin2005/zamp-invoice-processor/blob/6983c8eb35f3d0b6416284c88ed00f038f8d05f0/corpus/reports/tier2_dev_report.md)
+
 ## Source guide
 
 - [README.md](https://github.com/SriAswin2005/zamp-invoice-processor/blob/6983c8eb35f3d0b6416284c88ed00f038f8d05f0/README.md)

@@ -31,6 +31,8 @@ Install backend/requirements.txt in an isolated Python environment. From backend
 database.py also switches to PostgreSQL for a compatible configured URL. The training query orders by date ascending. Inspect the boundary date for a split across items. The last four commits change 22 files including frontend trends and mirrored docs assets. The delta includes inherited context.
 
 
+The tracked model metadata reports LightGBM, 223 items, 2,500 training rows and MAE 2.958. This is a saved summary. Its data split and provenance were not independently reproduced. [Artifact](https://github.com/SriAswin2005/Finternship-Elite-Crew/blob/55fb10f47a361c2f3c722f33b9ccf0f85b9661db/backend/models/model_info.json)
+
 ## Source guide
 
 - [.github/workflows/deploy-backend.yml](https://github.com/SriAswin2005/Finternship-Elite-Crew/blob/55fb10f47a361c2f3c722f33b9ccf0f85b9661db/.github/workflows/deploy-backend.yml)

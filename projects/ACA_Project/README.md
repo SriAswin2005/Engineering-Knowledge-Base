@@ -35,6 +35,8 @@ From the root install requirements.txt in an isolated environment, check weights
 The README introduction gives 97.59% classifier accuracy while its evaluation section gives 99.85% or higher. The latter also reports joint precision 98.05%, recall 96.91% and F1 97.48%. These claims lack a common independently established split and run. The evaluator iterates annotated images from the validation directory. Check coverage of images with no signs before interpreting false positives.
 
 
+Static inspection of the saved Keras archive confirms three double-convolution blocks, a 512-unit dense layer, 43 output units and sparse categorical cross-entropy. No model execution was required. [Artifact](https://github.com/SriAswin2005/ACA_Project/blob/3b719213cae9e277de85b98a2bb4b46d06ab5ce3/weights/cnn_best.keras)
+
 ## Source guide
 
 - [README.md](https://github.com/SriAswin2005/ACA_Project/blob/3b719213cae9e277de85b98a2bb4b46d06ab5ce3/README.md)
