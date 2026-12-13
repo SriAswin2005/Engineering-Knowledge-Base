@@ -40,6 +40,8 @@ Implementation descriptions reflect the pinned snapshot. Verified means directly
 
 ## Maintenance
 
+[Traffic-sign consolidation plan](maintenance/VISION_MIGRATION.md) · [Hosting inventory](maintenance/HOSTING.md)
+
 [Audit log](maintenance/AUDIT_LOG.md) · [Coverage](maintenance/COVERAGE_REPORT.md) · [Open questions](maintenance/OPEN_QUESTIONS.md) · [Update guide](maintenance/UPDATE_GUIDE.md) · [Changes](maintenance/CHANGELOG.md)
 
 [JSON](inventory/repositories.json) · [CSV](inventory/repositories.csv) · [Text review scope](inventory/text_scope.csv)
