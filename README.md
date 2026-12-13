@@ -2,7 +2,7 @@
 
 Private engineering record for SriAswin2005 · 13 December 2026
 
-**32 source repositories** · 22 public · 10 private · 2 forks · 27 with code or study materials · 2 README-only · 3 without a branch. This knowledge base is excluded.
+**27 active source repositories** · 21 public · 6 private · 2 forks · 5 retired. This knowledge base is excluded.
 
 Start with [AI context](AI_CONTEXT.md) for the owner’s technical background or [the repository index](REPOSITORY_INDEX.md) to find a system by name. Use the [technology index](TECHNOLOGY_INDEX.md) to trace an implementation and [relationships](PROJECT_RELATIONSHIPS.md) before treating projects as versions.
 
@@ -34,7 +34,7 @@ Implementation descriptions reflect the pinned snapshot. Verified means directly
 
 [Aswin](projects/Aswin/README.md) · [Car-Rental-System](projects/Car-Rental-System/README.md) · [Geopulse](projects/Geopulse/README.md) · [Library-Management-System](projects/Library-Management-System/README.md)
 
-## Concepts and placeholders
+## Cleanup history and placeholders
 
 [Amazon_ML_Challenge_2026](projects/Amazon_ML_Challenge_2026/README.md) · [EasyNotes](projects/EasyNotes/README.md) · [EasyNotes-Project](projects/EasyNotes-Project/README.md) · [Flight-Dynamics](projects/Flight-Dynamics/README.md) · [Library-Managment-system](projects/Library-Managment-system/README.md)
 

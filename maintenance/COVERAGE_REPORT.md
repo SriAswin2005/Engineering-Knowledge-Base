@@ -1,6 +1,6 @@
 # Coverage · 2026-12-13
 
-All 32 source records have an entry. 29 trees contained 1,858 files. 930 files yielded text for screening. Text processing includes PDF extraction and notebook source cells. It does not imply line-by-line manual review. The project and unit links identify evidence for the readings. [Text scope](../inventory/text_scope.csv) lists processed paths with sensitive names, some data directories and run outputs omitted. The difference between tracked and processed includes binary artifacts, data, media, generated assets, empty files and unsupported formats.
+This is the pre-cleanup snapshot. All 32 source records have an entry. 29 trees contained 1,858 files. 930 files yielded text for screening. Text processing includes PDF extraction and notebook source cells. It does not imply line-by-line manual review. The project and unit links identify evidence for the readings. [Text scope](../inventory/text_scope.csv) lists processed paths with sensitive names, some data directories and run outputs omitted. The difference between tracked and processed includes binary artifacts, data, media, generated assets, empty files and unsupported formats.
 
 Only one branch per populated source was returned. Each record pins its reviewed branch. No issue or pull request was returned by the combined open and closed issue queries. Public tags and release lists were checked. Ledger v5.3.0 matches its reviewed commit. Private tag enumeration was inconclusive. Git history dates may reflect uploads or inherited commits.
 

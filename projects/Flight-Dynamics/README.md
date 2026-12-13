@@ -1,10 +1,12 @@
 # Flight-Dynamics
 
+**Retired on 2026-12-13.** Historical record only.
+
 No branch or historical revision was available.
 
 **A · Little or no familiarity** · No code to attribute at this snapshot.
 
-[Private repository](https://github.com/SriAswin2005/Flight-Dynamics) · Project placeholder · No branch · Empty verified · 2026-12-13
+Private repository · Project placeholder · No branch · Empty verified · 2026-12-13
 
 Related records include [Flight-Dynamics-Engine](../Flight-Dynamics-Engine/README.md). See the [relationship assessment](../../PROJECT_RELATIONSHIPS.md).
 

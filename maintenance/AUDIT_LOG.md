@@ -7,3 +7,7 @@
 5. Compared the two fork heads with their upstreams. Linked version candidates without changing source history. Materialized project records and individual coursework units. See [coverage](COVERAGE_REPORT.md) and [open questions](OPEN_QUESTIONS.md) for the limits of this audit.
 
 6. Rechecked all 32 source branch listings against the discovery snapshot. No changes were observed. Verified a second owner page was empty and the new destination was private. Checked CSV and JSON for equality and verified local links and pinned file paths against the inspected trees.
+
+## 2026-12-13 · Cleanup
+
+Removed Amazon_ML_Challenge_2026, EasyNotes, EasyNotes-Project, Flight-Dynamics, Library-Managment-system. Both single-commit README files were preserved with matching Git blob IDs before cleanup. No application code was removed. [Retired inventory](../inventory/retired.json).

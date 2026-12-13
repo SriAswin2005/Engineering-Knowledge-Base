@@ -11,4 +11,4 @@
 - Check the [stencil boundary](../coursework/Haloflow/unit-02.md) with a partition-independent test field and compare counts against a serial implementation.
 - Trace the conflicting classifier metrics to an exact split and model. Confirm the EfficientNet fine-tuning run. Locate the corrected SVM notebook and GMM implementation if available.
 - Re-evaluate date handling in the invoice processor and validate demand forecasts on future periods. No live outcome is assumed.
-- Leave placeholders and the README-only records intact until cleanup is separately undertaken. No level confirmations are currently outstanding.
+- See the retired inventory for removed placeholders. No level confirmations are currently outstanding.
