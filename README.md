@@ -2,7 +2,7 @@
 
 Private engineering record for SriAswin2005 · 13 December 2026
 
-**27 active source repositories** · 21 public · 6 private · 2 forks · 5 retired. This knowledge base is excluded.
+**28 active source repositories** · 21 public · 7 private · 2 forks · 5 retired. This knowledge base is excluded.
 
 Start with [AI context](AI_CONTEXT.md) for the owner’s technical background or [the repository index](REPOSITORY_INDEX.md) to find a system by name. Use the [technology index](TECHNOLOGY_INDEX.md) to trace an implementation and [relationships](PROJECT_RELATIONSHIPS.md) before treating projects as versions.
 
@@ -28,7 +28,7 @@ Implementation descriptions reflect the pinned snapshot. Verified means directly
 
 ## Applications, assignments and challenges
 
-[campusfest-growth-center](projects/campusfest-growth-center/README.md) · [finn](projects/finn/README.md) · [haq](projects/haq/README.md) · [outcome-extractor](projects/outcome-extractor/README.md) · [sarvam-hack](projects/sarvam-hack/README.md) · [yms-financial-assignment](projects/yms-financial-assignment/README.md) · [yt-shorts-triage](projects/yt-shorts-triage/README.md) · [zamp-invoice-processor](projects/zamp-invoice-processor/README.md) · [zamp-ps1-keepwarm](projects/zamp-ps1-keepwarm/README.md)
+[campusfest-growth-center](projects/campusfest-growth-center/README.md) · [dore-ai](projects/dore-ai/README.md) · [finn](projects/finn/README.md) · [haq](projects/haq/README.md) · [outcome-extractor](projects/outcome-extractor/README.md) · [sarvam-hack](projects/sarvam-hack/README.md) · [yms-financial-assignment](projects/yms-financial-assignment/README.md) · [yt-shorts-triage](projects/yt-shorts-triage/README.md) · [zamp-invoice-processor](projects/zamp-invoice-processor/README.md) · [zamp-ps1-keepwarm](projects/zamp-ps1-keepwarm/README.md)
 
 ## Other software and collaboration
 

@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-16
+
+Added [dore-ai](projects/dore-ai/README.md) (Phase 1 complete & verified @ `8ca5e7bea`), updated repository/technology indexes, inventory JSON/CSV, and active counts (`28` active, `7` private).
+
 ## 2026-12-13
 
 Initial private inventory and owner-confirmed familiarity map. Added 32 canonical source records, 19 assignment and model studies, evidence links, fork comparisons, evaluation caveats and update procedures. No source changes.
